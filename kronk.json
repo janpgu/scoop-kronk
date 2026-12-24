@@ -19,7 +19,5 @@
     "homepage": "https://github.com/janpgu/kronk",
     "license": "MIT",
     "description": "Pull the lever. Zero-infrastructure job scheduler with history, retries, and natural language scheduling.",
-    "post_install": [
-        "kronk setup"
-    ]
+    "notes": "Kronk does not register scheduled tasks during installation. Run 'kronk setup' only if you want to enable automatic scheduling."
 }
