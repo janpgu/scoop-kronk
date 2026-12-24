@@ -1,25 +1,24 @@
 {
-    "version": "0.4.0",
+    "version": "0.4.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/janpgu/kronk/releases/download/v0.4.0/kronk-0.4.0-windows-amd64.zip",
+            "url": "https://github.com/janpgu/kronk/releases/download/v0.4.1/kronk-0.4.1-windows-amd64.zip",
             "bin": [
-                "kronk.exe"
+                "kronk.exe",
+                "kronk-tick.exe"
             ],
-            "hash": "625a5303da9b27d4f95448a1595b258b06b4046e3e7d3e37c4cea966bd407691"
+            "hash": "b0fa75dab8aa660dae0bda12c03ba2af174d546bf156f139d8609f1d90788fb4"
         },
         "arm64": {
-            "url": "https://github.com/janpgu/kronk/releases/download/v0.4.0/kronk-0.4.0-windows-arm64.zip",
+            "url": "https://github.com/janpgu/kronk/releases/download/v0.4.1/kronk-0.4.1-windows-arm64.zip",
             "bin": [
-                "kronk.exe"
+                "kronk.exe",
+                "kronk-tick.exe"
             ],
-            "hash": "81f9e129534d643edb4425e36d2dee37c2baa152badb5c4ee18a5e9545d5ea5f"
+            "hash": "f2ec58f2efcf9a21b0ba473acbf1877ea835b29d8377ca721b018c52b9c8bd60"
         }
     },
     "homepage": "https://github.com/janpgu/kronk",
     "license": "MIT",
-    "description": "Pull the lever. Zero-infrastructure job scheduler with history, retries, and natural language scheduling.",
-    "post_install": [
-        "kronk setup"
-    ]
+    "description": "Pull the lever. Zero-infrastructure job scheduler with history, retries, and natural language scheduling."
 }
