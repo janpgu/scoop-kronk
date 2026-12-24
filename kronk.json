@@ -1,19 +1,19 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/janpgu/kronk/releases/download/v0.3.0/kronk-0.3.0-windows-amd64.zip",
+            "url": "https://github.com/janpgu/kronk/releases/download/v0.4.0/kronk-0.4.0-windows-amd64.zip",
             "bin": [
                 "kronk.exe"
             ],
-            "hash": "dcdaad24be742b07273f36f4bddfcc0e696063fe1d9e37ac63698a928257539a"
+            "hash": "625a5303da9b27d4f95448a1595b258b06b4046e3e7d3e37c4cea966bd407691"
         },
         "arm64": {
-            "url": "https://github.com/janpgu/kronk/releases/download/v0.3.0/kronk-0.3.0-windows-arm64.zip",
+            "url": "https://github.com/janpgu/kronk/releases/download/v0.4.0/kronk-0.4.0-windows-arm64.zip",
             "bin": [
                 "kronk.exe"
             ],
-            "hash": "1a5f7207f84ec297546211bd1698553155e013215f02d5b99d1543bcd8633bd2"
+            "hash": "81f9e129534d643edb4425e36d2dee37c2baa152badb5c4ee18a5e9545d5ea5f"
         }
     },
     "homepage": "https://github.com/janpgu/kronk",
